@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Happy New Year, My Love</title>
+    <meta name="claude:search" content="Kartu ucapan tahun baru 2027 untuk pasangan. Jawab pertanyaan nama, baca slide kalimat, lalu buka surat dengan foto polaroid. Berlatar boneka beruang dan capybara berjatuhan.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="isi">
+    <!-- Gambar boneka (dipakai berulang) -->
+    <svg width="0" height="0" style="position:absolute">
+        <symbol id="beruang" viewBox="0 0 100 100">
+        <g fill="#b97a4b">
+            <circle cx="30" cy="17" r="11"/><circle cx="70" cy="17" r="11"/>
+            <ellipse cx="22" cy="66" rx="11" ry="9"/><ellipse cx="78" cy="66" rx="11" ry="9"/>
+            <ellipse cx="50" cy="72" rx="25" ry="22"/><circle cx="50" cy="36" r="25"/>
+            <circle cx="31" cy="90" r="10"/><circle cx="69" cy="90" r="10"/>
+        </g>
+        <g fill="#f3d6b3"><ellipse cx="50" cy="45" rx="13" ry="10"/><ellipse cx="50" cy="74" rx="14" ry="13"/></g>
+        <g fill="#3b2418"><circle cx="40" cy="33" r="3.5"/><circle cx="60" cy="33" r="3.5"/><ellipse cx="50" cy="41" rx="5" ry="3.5"/></g>
+        </symbol>
+        <symbol id="capybara" viewBox="0 0 100 100">
+        <g fill="#a9804f">
+            <circle cx="29" cy="18" r="8"/><circle cx="71" cy="18" r="8"/>
+            <ellipse cx="50" cy="70" rx="33" ry="25"/>
+            <rect x="23" y="16" width="54" height="52" rx="21"/>
+        </g>
+        <rect x="30" y="41" width="40" height="28" rx="13" fill="#7d5a37"/>
+        <g fill="#2e1d10"><circle cx="35" cy="34" r="3.5"/><circle cx="65" cy="34" r="3.5"/>
+            <ellipse cx="42" cy="49" rx="3" ry="4"/><ellipse cx="58" cy="49" rx="3" ry="4"/></g>
+        <g fill="#8a6540"><ellipse cx="33" cy="91" rx="9" ry="7"/><ellipse cx="67" cy="91" rx="9" ry="7"/></g>
+        <circle cx="50" cy="7" r="8" fill="#ff9f43"/>
+        </symbol>
+    </svg>
+
+    <div class="hujan"></div>
+
+    <!-- Layar 1: tanya nama -->
+    <section class="layar aktif" id="layar-nama">
+        <form class="kotak-nama">
+        <h1>Can I know who is this? 🤔</h1>
+        <input id="nama" autocomplete="off" placeholder="Your Name" aria-label="Your Name">
+        <div class="petunjuk">Hint: awalannya <b>L</b> dan akhirannya <b>A</b></div>
+        <button>Enter</button>
+        <div class="salah" role="status"></div>
+        </form>
+    </section>
+
+    <!-- Layar 2: slide kalimat -->
+    <section class="layar" id="layar-slide">
+        <p class="kalimat" aria-live="polite"></p>
+        <div class="navigasi">
+        <button class="mundur">← Reverse</button>
+        <button class="maju">Next →</button>
+        </div>
+    </section>
+
+    <!-- Layar 3: surat -->
+    <section class="layar" id="layar-surat">
+        <div class="kartu">
+        <div class="dalam">
+            <p>Dear, my love, my Lidiya</p>
+            <p>I know we've been together since like a month ago, but in that kind short of time, we've been making new memories together in year 2026. Even though it's still not that much, but I will always and always cherish them with all of my deepest heart. I hope in this new round of life, year 2027, we both can still be making new memories together and chasing our dreams together, supporting each other, loving each other, caring each other, and most importantly having YOU alongside with me. I wont ask anything more other than your love for me. Enjoy this night and Happy New Year 2027, my loveee. Love youuuu</p>
+            <p>Sincerely, your love<br>
+            Alvaroツ</p>
+            <div class="foto"><img src="foto.png" alt="Alvaro"></div>
+        </div>
+        <button class="sampul">
+            <svg class="maskot" viewBox="0 0 100 100"><use href="#capybara"/></svg>
+            <h1>My First and Last Letter for You in Year 2026</h1>
+            <span class="ajakan">Open Here 💌</span>
+        </button>
+        </div>
+    </section>
+</main>
+
+<audio id="lagu" src="lagu.mp3" loop preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
